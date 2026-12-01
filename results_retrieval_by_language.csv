@@ -1,0 +1,5 @@
+query_type,Hit@1,Recall@3,Precision@3,MRR
+code_mixed,0.5,0.64,0.2133,0.5667
+cross_lingual,0.0102,0.0612,0.0204,0.034
+english,0.6053,0.8421,0.2807,0.7237
+indic,0.4286,0.7857,0.2619,0.5952

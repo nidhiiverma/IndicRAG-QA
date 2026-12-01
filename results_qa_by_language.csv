@@ -1,0 +1,5 @@
+query_type,rag_exact_match,rag_token_f1,rag_semantic_sim
+code_mixed,0.375,0.4697,0.7014
+cross_lingual,0.0,0.2512,0.491
+english,0.2857,0.6121,0.7036
+indic,0.25,0.5837,0.7263

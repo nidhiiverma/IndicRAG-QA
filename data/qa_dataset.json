@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "Q001",
+    "query": "What must the higher education institution submit online after meeting eligibility criteria?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_008",
+    "gold_answer": "An online application with the required documents to the commission."
+  },
+  {
+    "id": "Q002",
+    "query": "आयोग को प्रत्येक पररसर के लिए क्या अलग‑अलग किया जाएगा?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_008",
+    "gold_answer": "हर पररसर के लिए अलग आवेदन किया जाएगा।"
+  },
+  {
+    "id": "Q003",
+    "query": "Eligibility criteria poori karne ke baad institute ko kya online submit karna hoga?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_008",
+    "gold_answer": "Commission ko required documents ke saath online application."
+  },
+  {
+    "id": "Q004",
+    "query": "Which portal is used to upload the supporting documents?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_008",
+    "gold_answer": "The commission's portal (जिश्वजिद्यालय अनुदान आयोग के पोर्टल)."
+  },
+  {
+    "id": "Q005",
+    "query": "What certificate is awarded to students who complete level 4.5?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_022",
+    "gold_answer": "नातकपूिच प्रमाणपत्र"
+  },
+  {
+    "id": "Q006",
+    "query": "स्तर‑5 में पुनः प्रवेश की अनुमति कितने दिनों के भीतर है?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_022",
+    "gold_answer": "सात दिनों के भीतर"
+  },
+  {
+    "id": "Q007",
+    "query": "Level 4.5 complete karne ke liye minimum kitne credit courses chahiye?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_022",
+    "gold_answer": "40 credit courses, minimum 4 credit courses"
+  },
+  {
+    "id": "Q008",
+    "query": "From which academic session are NAAC and NIRF ranking requirements valid according to the new proviso?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_ODL_3rd_Amendment_2024_EN_007",
+    "gold_answer": "From the academic session beginning July‑August 2024 onward."
+  },
+  {
+    "id": "Q009",
+    "query": "नए प्रावधान के अनुसार NAAC और NIRF रैंकिंग आवश्यकताएँ किस सत्र से लागू होंगी?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_ODL_3rd_Amendment_2024_EN_007",
+    "gold_answer": "जुलाई‑अगस्त 2024 से शुरू होने वाले शैक्षणिक सत्र से।"
+  },
+  {
+    "id": "Q010",
+    "query": "NAAC aur NIRF ranking ki requirements kab se valid hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_ODL_3rd_Amendment_2024_EN_007",
+    "gold_answer": "July‑August 2024 academic session onward."
+  },
+  {
+    "id": "Q011",
+    "query": "What does the Standing Committee consider for a foreign higher educational institution applicant?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_034",
+    "gold_answer": "its strengths, outstanding contribution, research"
+  },
+  {
+    "id": "Q012",
+    "query": "विदेशी उच्च शिक्षा संस्थान के आवेदन के लिए स्थायी समिति क्या विचार करती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_034",
+    "gold_answer": "उसकी ताकतें, उत्कृष्ट योगदान, अनुसंधान"
+  },
+  {
+    "id": "Q013",
+    "query": "Foreign university applicant ke liye Standing Committee kya consider karti hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_034",
+    "gold_answer": "strengths, outstanding contribution, research"
+  },
+  {
+    "id": "Q014",
+    "query": "स्थायी समिति विदेशी उच्च शिक्षा संस्थान की किस बात को देखती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_034",
+    "gold_answer": "उसकी ताकतें, उत्कृष्ट योगदान, अनुसंधान"
+  },
+  {
+    "id": "Q015",
+    "query": "When can students choose the Accelerated degree programme (ADP)?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_064",
+    "gold_answer": "At the end of the first semester or the second semester, not beyond."
+  },
+  {
+    "id": "Q016",
+    "query": "ADP किस स्तर पर लागू होता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_064",
+    "gold_answer": "केवल स्नातक स्तर पर लागू होता है।"
+  },
+  {
+    "id": "Q017",
+    "query": "ADP join karne ke baad students ko extra credits kab milte hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_064",
+    "gold_answer": "Second ya third semester se, transition time ke hisaab se."
+  },
+  {
+    "id": "Q018",
+    "query": "ADP और EDP के तहत ट्रांसक्रिप्ट में क्या रिकॉर्ड किया जाता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_064",
+    "gold_answer": "केवल उस सेमेस्टर में लिये गए कोर्स।"
+  },
+  {
+    "id": "Q019",
+    "query": "How many credits are required for an undergraduate diploma?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_056",
+    "gold_answer": "80 credits plus a minimum 4‑credit skill‑enhancement course."
+  },
+  {
+    "id": "Q020",
+    "query": "अंडरग्रेजुएट डिप्लोमा के लिए न्यूनतम कितने क्रेडिट चाहिए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_056",
+    "gold_answer": "80 क्रेडिट और अतिरिक्त 4‑क्रेडिट स्किल‑एन्हांसमेंट कोर्स।"
+  },
+  {
+    "id": "Q021",
+    "query": "Undergraduate diploma ke liye kitne credits chahiye aur extra skill course kitna hona chahiye?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_056",
+    "gold_answer": "80 credits plus a 4‑credit skill‑enhancement course."
+  },
+  {
+    "id": "Q022",
+    "query": "Who decides the weightage of evaluation units for each course?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_051",
+    "gold_answer": "The appropriate academic body of the university."
+  },
+  {
+    "id": "Q023",
+    "query": "कौन से निकाय द्वारा प्रत्येक कोर्स की मूल्यांकन इकाइयों का वज़न निर्धारित किया जाता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_051",
+    "gold_answer": "विश्वविद्यालय की उपयुक्त शैक्षणिक निकाय।"
+  },
+  {
+    "id": "Q024",
+    "query": "University ko UGC ke guidelines adopt karne ka kaun sa responsibility hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_051",
+    "gold_answer": "University."
+  },
+  {
+    "id": "Q025",
+    "query": "HEIs को न्यूनतम उपस्थिति आवश्यकता तय करने के लिए किसकी मंजूरी चाहिए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_051",
+    "gold_answer": "उनके वैधानिक निकायों की मंजूरी।"
+  },
+  {
+    "id": "Q026",
+    "query": "What happens if a higher education institution violates the rules?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_029",
+    "gold_answer": "It may be barred from participating in grant commission schemes."
+  },
+  {
+    "id": "Q027",
+    "query": "कौन सी संस्था ज्ञान के मान्यकरण के लिए मूल्यांकन करेगी?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_029",
+    "gold_answer": "मान्यता प्राप्त उच्च शिक्षा संस्थान यूजीसी के RPL दिशानिर्देशों के अनुसार।"
+  },
+  {
+    "id": "Q028",
+    "query": "HEI ko rule violate karne par kya sanction mil sakta hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_029",
+    "gold_answer": "Commission usko grant schemes me bhag lene se rok sakti hai."
+  },
+  {
+    "id": "Q029",
+    "query": "What report must be submitted from a recognized body?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_033",
+    "gold_answer": "The latest Accreditation or Quality Assurance report from a recognized body."
+  },
+  {
+    "id": "Q030",
+    "query": "विदेशी उच्च शिक्षा संस्थान की मान्यता किस आधार पर होगी?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_033",
+    "gold_answer": "देश मूल में मान्यता प्राप्त और मुख्य कैंपस के समान योग्यता के रूप में।"
+  },
+  {
+    "id": "Q031",
+    "query": "Standing Committee ko kaunse criteria se applications assess karna hota hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_033",
+    "gold_answer": "Credibility, programmes, potential to strengthen educational opportunities in India, and proposed academic infrastructure."
+  },
+  {
+    "id": "Q032",
+    "query": "विदेशी विश्वविद्यालय के कैंपस स्थापित करने की प्रक्रिया में कौन सी समिति बनती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_033",
+    "gold_answer": "एक Standing Committee बनती है।"
+  },
+  {
+    "id": "Q033",
+    "query": "What type of assessment will higher education institutions prioritize?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_020",
+    "gold_answer": "Continuous constructive assessment."
+  },
+  {
+    "id": "Q034",
+    "query": "How often must the Foreign Higher Educational Institution submit an audit report to the Commission?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_044",
+    "gold_answer": "Annually."
+  },
+  {
+    "id": "Q035",
+    "query": "विदेशी उच्च शिक्षा संस्थान को आयोग को ऑडिट रिपोर्ट कितनी बार देनी होती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_044",
+    "gold_answer": "वार्षिक रूप से।"
+  },
+  {
+    "id": "Q036",
+    "query": "Foreign university ko audit report kitni frequently Commission ko submit karni hoti hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_044",
+    "gold_answer": "Har saal."
+  },
+  {
+    "id": "Q037",
+    "query": "क्या विदेशी उच्च शिक्षा संस्थान बिना आयोग की मंजूरी के कोर्स बंद कर सकता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_044",
+    "gold_answer": "नहीं, पहले मंजूरी लेनी होगी।"
+  },
+  {
+    "id": "Q038",
+    "query": "What condition must a foreign school qualification meet to be considered equivalent for Indian undergraduate admission?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_037",
+    "gold_answer": "It must be from a system currently accepted by Indian universities as equivalent to State Boards, CBSE, or CISCE."
+  },
+  {
+    "id": "Q039",
+    "query": "विदेशी स्कूल की योग्यता को भारतीय स्नातक प्रवेश के लिए समकक्ष कब माना जाएगा?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_037",
+    "gold_answer": "जब वह वर्तमान में भारतीय विश्वविद्यालयों द्वारा भारतीय बोर्डों के समान माना जाता है।"
+  },
+  {
+    "id": "Q040",
+    "query": "Foreign school ki qualification ko Indian undergraduate admission ke liye equivalence milne ke liye kya criteria hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_037",
+    "gold_answer": "System ko India ke universities dwara accepted hona chahiye, jaise State Boards, CBSE, ya CISCE."
+  },
+  {
+    "id": "Q041",
+    "query": "विदेशी छात्र को कितने वर्षों की स्कूल शिक्षा पूरी करनी चाहिए ताकि वह भारतीय स्नातक कार्यक्रम में प्रवेश ले सके?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_037",
+    "gold_answer": "कम से कम बारह वर्ष की स्कूल शिक्षा, जो संबंधित विदेशी देश के उच्च शिक्षा प्रणाली द्वारा मान्य हो।"
+  },
+  {
+    "id": "Q042",
+    "query": "What misconduct condition disqualifies an applicant?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_003",
+    "gold_answer": "Applicant must not be found guilty of misconduct or breach of discipline."
+  },
+  {
+    "id": "Q043",
+    "query": "कौन सी शर्त बताती है कि छात्र को दोबारा वही पोस्ट‑मैट्रिक स्तर पढ़ने पर अयोग्य माना जाता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_003",
+    "gold_answer": "If the applicant has already passed one stage of post‑matric education and is studying the same stage again, they are ineligible."
+  },
+  {
+    "id": "Q044",
+    "query": "Agar koi student correspondence course kar raha ho, to scholarship mil sakti hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_003",
+    "gold_answer": "No, applicants pursuing studies through correspondence courses are not eligible."
+  },
+  {
+    "id": "Q045",
+    "query": "एक ही स्तर के दो प्रोफेशनल कोर्स करने वाले छात्र को स्कॉलरशिप क्यों नहीं मिलती?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_003",
+    "gold_answer": "Because completing one professional course and then pursuing another at the same level makes the applicant ineligible."
+  },
+  {
+    "id": "Q046",
+    "query": "What is the registration number mentioned in the passage?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_001",
+    "gold_answer": "REGD. No. D. L.-33004/99"
+  },
+  {
+    "id": "Q047",
+    "query": "पैसेज में किस तारीख को नई ददल्ली में प्रकाशित किया गया?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_001",
+    "gold_answer": "26 माचच, 2025"
+  },
+  {
+    "id": "Q048",
+    "query": "2304 GI/2025 (1) ka reference kya hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_001",
+    "gold_answer": "Document identifier at the start of the passage."
+  },
+  {
+    "id": "Q049",
+    "query": "Which act and sections are cited regarding minimum standards for grants?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_001",
+    "gold_answer": "जिश् िजिद्यालय अनुदान आयोग अजधजनयम, 1956, Section 12 clause (ञ) and Section 26 sub‑clause (1) clauses (च) and (छ)."
+  },
+  {
+    "id": "Q050",
+    "query": "Which body recognizes the HEIs for awarding certificates and undergraduate diplomas?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_017",
+    "gold_answer": "UGC (University Grants Commission)."
+  },
+  {
+    "id": "Q051",
+    "query": "उच्च शिक्षा संस्थानों (HEIs) को कौन मान्यता देता है?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_017",
+    "gold_answer": "यूजीसी (University Grants Commission)."
+  },
+  {
+    "id": "Q052",
+    "query": "UGC ke dwara recognized HEIs se kaunse programmes milenge?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_017",
+    "gold_answer": "Certificates and undergraduate diploma programmes."
+  },
+  {
+    "id": "Q053",
+    "query": "What framework aligns with both undergraduate and postgraduate curricula?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_017",
+    "gold_answer": "Core Credit Framework."
+  },
+  {
+    "id": "Q054",
+    "query": "What is the duration and credit requirement for an Honours undergraduate degree?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_049",
+    "gold_answer": "Four years and 160 credits (level 6)."
+  },
+  {
+    "id": "Q055",
+    "query": "UG प्रोग्राम में दो डिग्री एक साथ करने की अनुमति कब दी गई है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_049",
+    "gold_answer": "UG में दो प्रोग्राम एक साथ, लचीलापन के साथ, UGC के दिशानिर्देशों के अनुसार।"
+  },
+  {
+    "id": "Q056",
+    "query": "Kya student ek saath PG aur UG dono programmes kar sakta hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_049",
+    "gold_answer": "Haan, UG aur PG dono do programme ek saath kar sakte hain, UGC ke niyam ke tahat."
+  },
+  {
+    "id": "Q057",
+    "query": "क्या किसी छात्र को PG प्रवेश के लिए अपने UG मेजर से अलग विषय में प्रवेश मिल सकता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_049",
+    "gold_answer": "Haan, agar national ya university level ki entrance exam pass kare."
+  },
+  {
+    "id": "Q058",
+    "query": "What must HEIs adopt for grade conversion?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_053",
+    "gold_answer": "A table converting grades to percentages and vice‑versa."
+  },
+  {
+    "id": "Q059",
+    "query": "HEIs को ग्रेड को प्रतिशत में बदलने के लिए क्या अपनाना चाहिए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_053",
+    "gold_answer": "ग्रेड‑से‑प्रतिशत और प्रतिशत‑से‑ग्रेड तालिका।"
+  },
+  {
+    "id": "Q060",
+    "query": "University evaluation confidential hai, lekin student ko kya milta hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_053",
+    "gold_answer": "Student ko apna answer script access milta hai."
+  },
+  {
+    "id": "Q061",
+    "query": "छात्र को किस प्रकार का मूल्यांकन प्रक्रिया मिलती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_053",
+    "gold_answer": "गोपनीय प्रक्रिया, लेकिन प्रणाली पारदर्शी और उत्तरपत्र तक पहुँच।"
+  },
+  {
+    "id": "Q062",
+    "query": "What types of programmes does the UGC allow under Academic Collaboration?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_027",
+    "gold_answer": "Twinning, Joint Degree, and Dual Degree programmes."
+  },
+  {
+    "id": "Q063",
+    "query": "UGC ने शैक्षणिक सहयोग के तहत कौन‑से कार्यक्रमों की अनुमति दी है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_027",
+    "gold_answer": "ट्विनिंग, संयुक्त डिग्री और द्वैध डिग्री कार्यक्रम।"
+  },
+  {
+    "id": "Q064",
+    "query": "National Credit Framework ka main purpose kya hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_027",
+    "gold_answer": "To unify credits from school, higher, and vocational education."
+  },
+  {
+    "id": "Q065",
+    "query": "राष्ट्रीय उच्च शिक्षा योग्यता ढांचा किस उद्देश्य से विकसित किया गया?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_027",
+    "gold_answer": "Qualifications को स्तरों के अनुसार वर्गीकृत और मान्यता देने के लिए।"
+  },
+  {
+    "id": "Q066",
+    "query": "What is the objective of the Post Matric Merit Scholarship?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_006",
+    "gold_answer": "The passage does not state the objective."
+  },
+  {
+    "id": "Q067",
+    "query": "पोस्ट मैट्रिक मेरिट स्कॉलरशिप का उद्देश्य क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_006",
+    "gold_answer": "पैसेज में उद्देश्य का उल्लेख नहीं है।"
+  },
+  {
+    "id": "Q068",
+    "query": "Post Matric Merit Scholarship ka objective kya hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_006",
+    "gold_answer": "Passage mein objective ka koi zikr nahi hai."
+  },
+  {
+    "id": "Q069",
+    "query": "क्या पोस्ट मैट्रिक मेरिट स्कॉलरशिप पूरी तरह से सरकार द्वारा फंडेड है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_006",
+    "gold_answer": "पैसेज में फंडिंग के बारे में जानकारी नहीं दी गई है।"
+  },
+  {
+    "id": "Q070",
+    "query": "Who can students appeal to if a foreign university does not redress grievances?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_045",
+    "gold_answer": "The commission for redressal of their grievances."
+  },
+  {
+    "id": "Q071",
+    "query": "विदेशी उच्च शिक्षा संस्थान को भारत में कैंपस स्थापित करने के लिए किसकी पूर्व स्वीकृति चाहिए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_045",
+    "gold_answer": "आयोग की पूर्व स्वीकृति।"
+  },
+  {
+    "id": "Q072",
+    "query": "Foreign university ko India mein program offer karne ke liye kiski approval zaroori hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_045",
+    "gold_answer": "Commission ki prior approval."
+  },
+  {
+    "id": "Q073",
+    "query": "आयोग को कैंपस का दौरा करने का अधिकार किस कारण से है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_045",
+    "gold_answer": "इन्फ्रास्ट्रक्चर, शैक्षणिक कार्यक्रम और समग्र गुणवत्ता जांचने के लिए।"
+  },
+  {
+    "id": "Q074",
+    "query": "What does the Commission issue when the Standing Committee recommends acceptance?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_041",
+    "gold_answer": "An equivalence certificate."
+  },
+  {
+    "id": "Q075",
+    "query": "यदि समिति को जानकारी अपर्याप्त लगती है तो आवेदक को कितना समय दिया जाता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_041",
+    "gold_answer": "पंद्रह कार्य दिवस।"
+  },
+  {
+    "id": "Q076",
+    "query": "Standing Committee agar insufficient info paata hai to applicant ko kitne din me info dena hota hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_041",
+    "gold_answer": "Fifteen working days."
+  },
+  {
+    "id": "Q077",
+    "query": "समिति की सिफ़ारिश और स्वीकृति के बाद प्रमाणपत्र कहाँ उपलब्ध होगा?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_041",
+    "gold_answer": "Commission के पोर्टल पर।"
+  },
+  {
+    "id": "Q078",
+    "query": "What does \"Online Mode\" mean according to the passage?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_044",
+    "gold_answer": "A mode of providing flexible learning by overcoming teacher-learner separation using the internet, e‑learning materials and technology‑assisted delivery."
+  },
+  {
+    "id": "Q079",
+    "query": "Within how many days must the commission present its report after receiving a complete application for permanent establishment?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_011",
+    "gold_answer": "Within sixty days."
+  },
+  {
+    "id": "Q080",
+    "query": "स्थायी सजिजत की जाँच के बाद आयोग कितने दिनों में अनुशोधन प्रदान कर सकता है?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_011",
+    "gold_answer": "साठ दिनों के भीतर।"
+  },
+  {
+    "id": "Q081",
+    "query": "Permanent establishment ki request ke baad commission ko kitna time milta hai approval dene ko?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_011",
+    "gold_answer": "60 din."
+  },
+  {
+    "id": "Q082",
+    "query": "What is the maximum period after approval for a higher education institution to start operations in India?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_011",
+    "gold_answer": "Within two years."
+  },
+  {
+    "id": "Q083",
+    "query": "Within how many days must the Standing Committee place its recommendations before the Commission?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_035",
+    "gold_answer": "Sixty days."
+  },
+  {
+    "id": "Q084",
+    "query": "आयोग को सिफ़ारिशें कब तक प्रस्तुत करनी होती हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_035",
+    "gold_answer": "आवेदन प्राप्ति के साठ दिनों के भीतर।"
+  },
+  {
+    "id": "Q085",
+    "query": "Commission ko in‑principle approval dene ke liye kitna time milta hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_035",
+    "gold_answer": "Sixty days."
+  },
+  {
+    "id": "Q086",
+    "query": "विदेशी विश्वविद्यालय को भारत में कैंपस स्थापित करने के लिए अधिकतम समय क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_035",
+    "gold_answer": "दो साल (approval के दो वर्ष के भीतर)।"
+  },
+  {
+    "id": "Q087",
+    "query": "Under which sections of the 1956 act does the commission exercise its powers?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_HI_005",
+    "gold_answer": "Section 12 (clause (ञ)) and Section 26(1) (clauses (च) and (छ))."
+  },
+  {
+    "id": "Q088",
+    "query": "कौन सा वर्ष में जिजनयम बनाया जाएगा?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_HI_005",
+    "gold_answer": "2025 में।"
+  },
+  {
+    "id": "Q089",
+    "query": "University Grants Commission ka kaam kya hai private institutions ki qualifications ko?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_HI_005",
+    "gold_answer": "Unki qualifications ko मान्यता और समतुल्यता देना।"
+  },
+  {
+    "id": "Q090",
+    "query": "Which modes other than regular are creditizable according to the passage?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_050",
+    "gold_answer": "ODL, Online and RPL modes."
+  },
+  {
+    "id": "Q091",
+    "query": "कौन से मोड्स को नियमित मोड्स के अलावा क्रेडिट दिया जा सकता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_050",
+    "gold_answer": "ODL, Online और RPL मोड्स।"
+  },
+  {
+    "id": "Q092",
+    "query": "ODL ya Online mode se credits kaise milte hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_050",
+    "gold_answer": "Through a well-defined assessment process and they are incorporated in the transcript."
+  },
+  {
+    "id": "Q093",
+    "query": "UG/PG कार्यक्रम में नियमित मोड्स के अलावा कौन‑से मोड्स के क्रेडिट मान्य हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_050",
+    "gold_answer": "ODL, Online, और RPL मोड्स।"
+  },
+  {
+    "id": "Q094",
+    "query": "Who is eligible to apply for the Post Matric Merit Scholarship?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_002",
+    "gold_answer": "Bonafide permanent residents of Mizoram or their children/wards."
+  },
+  {
+    "id": "Q095",
+    "query": "पोस्ट मैट्रिक मेरिट स्कॉलरशिप के लिए न्यूनतम अंक कितने चाहिए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_002",
+    "gold_answer": "आखिरी बोर्ड या विश्वविद्यालय परीक्षा में कम से कम 60% अंक या प्रथम डिवीजन/क्लास।"
+  },
+  {
+    "id": "Q096",
+    "query": "Mizoram ka permanent resident hona zaroori hai ya uska bachcha bhi apply kar sakta hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_002",
+    "gold_answer": "Applicant ya uska child/ward must be bonafide permanent resident of Mizoram."
+  },
+  {
+    "id": "Q097",
+    "query": "क्या मेडिकल पोस्टग्रेजुएट कोडर्स को कोर्स के दौरान प्रैक्टिस करने की अनुमति नहीं है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_002",
+    "gold_answer": "Postgraduate medicine students are eligible only if they cannot practice during the course."
+  },
+  {
+    "id": "Q098",
+    "query": "When does a student start earning extra credits if they join the ADP after the first semester?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_065",
+    "gold_answer": "From the second semester onward."
+  },
+  {
+    "id": "Q099",
+    "query": "यदि छात्र पहले सेमेस्टर के बाद ADP में शामिल होते हैं तो अतिरिक्त क्रेडिट कब शुरू होते हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_065",
+    "gold_answer": "दूसरे सेमेस्टर से।"
+  },
+  {
+    "id": "Q100",
+    "query": "ADP join karne ke baad extra credits kab se milte hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_065",
+    "gold_answer": "Second semester if after first; third semester if after second."
+  },
+  {
+    "id": "Q101",
+    "query": "3‑वर्षीय स्नातक कार्यक्रम में अधिकतम कितने सेमेस्टर कम किए जा सकते हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_065",
+    "gold_answer": "एक सेमेस्टर कम, यानी पाँच सेमेस्टर में पूरा किया जा सकता है।"
+  },
+  {
+    "id": "Q102",
+    "query": "What is the UI number mentioned for the 2024 regulation?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_ODL_3rd_Amendment_2024_HI_002",
+    "gold_answer": "1/2024"
+  },
+  {
+    "id": "Q103",
+    "query": "जिश् िजिद्यालय अनुदान आयोग का नियम किस वर्ष का है?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_ODL_3rd_Amendment_2024_HI_002",
+    "gold_answer": "2020"
+  },
+  {
+    "id": "Q104",
+    "query": "NIRF ranking ki applicability ka month aur year kya hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_ODL_3rd_Amendment_2024_HI_002",
+    "gold_answer": "August 2024"
+  },
+  {
+    "id": "Q105",
+    "query": "What is the document code listed at the end of the passage?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_ODL_3rd_Amendment_2024_HI_002",
+    "gold_answer": "CG-DL-E-03052024-254029"
+  },
+  {
+    "id": "Q106",
+    "query": "When can a student choose ADP according to the passage?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_034",
+    "gold_answer": "At the end of the first or second semester only."
+  },
+  {
+    "id": "Q107",
+    "query": "एडीपी का चयन कब किया जा सकता है?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_034",
+    "gold_answer": "पहले या दूसरे सेमेस्टर के अंत में।"
+  },
+  {
+    "id": "Q108",
+    "query": "ADP select karne ka last semester kaun sa hota hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_034",
+    "gold_answer": "First ya second semester ke end."
+  },
+  {
+    "id": "Q109",
+    "query": "How many semesters can a student reduce in a three-year program?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_034",
+    "gold_answer": "Up to one semester."
+  },
+  {
+    "id": "Q110",
+    "query": "When do the Recruitment Rules, 2025 become effective?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_013",
+    "gold_answer": "On the date of their publication in the Official Gazette."
+  },
+  {
+    "id": "Q111",
+    "query": "भर्ती नियम 2025 कब लागू होते हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_013",
+    "gold_answer": "आधिकारिक गजट में प्रकाशित होने की तिथि पर।"
+  },
+  {
+    "id": "Q112",
+    "query": "Recruitment Rules 2025 ka effective date kya hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_013",
+    "gold_answer": "Official Gazette mein publish hone ki date."
+  },
+  {
+    "id": "Q113",
+    "query": "कौन से विवाह संबंधी स्थितियों में व्यक्ति पद के लिए अयोग्य माना जाता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_013",
+    "gold_answer": "यदि वह ऐसे व्यक्ति से शादी करे जिसका जीवनसाथी जीवित हो, या अपने जीवनसाथी के साथ किसी अन्य व्यक्ति से शादी करे।"
+  },
+  {
+    "id": "Q114",
+    "query": "What types of programmes can a foreign higher educational institution conduct in India?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_028",
+    "gold_answer": "Certificate, diploma, degree, research and other programmes."
+  },
+  {
+    "id": "Q115",
+    "query": "विदेशी उच्च शिक्षा संस्थान भारत में कौन‑से कार्यक्रम चला सकता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_028",
+    "gold_answer": "सर्टिफिकेट, डिप्लोमा, डिग्री, रिसर्च और अन्य कार्यक्रम।"
+  },
+  {
+    "id": "Q116",
+    "query": "Foreign university ko India mein kaunse programmes conduct karne ki permission hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_028",
+    "gold_answer": "Certificate, diploma, degree, research aur anya programmes."
+  },
+  {
+    "id": "Q117",
+    "query": "विदेशी संस्थान कौन‑से शैक्षणिक स्तरों पर कार्यक्रम चला सकते हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_028",
+    "gold_answer": "अंडरग्रेजुएट, पोस्टग्रेजुएट, डॉक्टोरल और पोस्ट‑डॉक्टोरल स्तर।"
+  },
+  {
+    "id": "Q118",
+    "query": "What is the short title of these recruitment rules?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_012",
+    "gold_answer": "University Grants Commission (Lower Division Clerk and Multi Tasking Staff) Recruitment Rules, 2025."
+  },
+  {
+    "id": "Q119",
+    "query": "इन नियमों का G.S.R. नंबर क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_012",
+    "gold_answer": "912(E)."
+  },
+  {
+    "id": "Q120",
+    "query": "University Grants Commission ke recruitment rules kis act ke tahat banaye gaye hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_012",
+    "gold_answer": "University Grants Commission Act, 1956."
+  },
+  {
+    "id": "Q121",
+    "query": "इन नियमों का प्रभावी होने की तिथि कब है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_012",
+    "gold_answer": "जारी होने की तिथि, अर्थात Official Gazette में प्रकाशित होने पर।"
+  },
+  {
+    "id": "Q122",
+    "query": "How long must international faculty stay in India according to the passage?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_038",
+    "gold_answer": "At least one semester."
+  },
+  {
+    "id": "Q123",
+    "query": "विदेशी उच्च शिक्षा संस्थान को भारत में छात्रों को प्रवेश देने और शुल्क लेने से पहले क्या करना आवश्यक है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_038",
+    "gold_answer": "नियमों के तहत अनुमोदन प्राप्त करना।"
+  },
+  {
+    "id": "Q124",
+    "query": "Foreign university ko online lectures ka kitna percent allowed hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_038",
+    "gold_answer": "Maximum ten percent of programme requirements."
+  },
+  {
+    "id": "Q125",
+    "query": "क्या कार्यक्रम को पूरी तरह ऑनलाइन या ओपन एंड डिस्टेंस लर्निंग मोड में पेश किया जा सकता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_038",
+    "gold_answer": "नहीं, केवल 10% तक ऑनलाइन लेक्चर की अनुमति है।"
+  },
+  {
+    "id": "Q126",
+    "query": "What does \"course\" refer to in these regulations?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_029",
+    "gold_answer": "One of the units that comprise a programme of study."
+  },
+  {
+    "id": "Q127",
+    "query": "इन नियमों में \"fees\" का क्या अर्थ है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_029",
+    "gold_answer": "कोर्स या प्रोग्राम में नामांकित छात्रों द्वारा भुगतान किए जाने वाले सभी शुल्क, जिसमें ट्यूशन और विकास शुल्क शामिल हैं।"
+  },
+  {
+    "id": "Q128",
+    "query": "Foreign Higher Educational Institutions me kaun kaun se legal forms shamil hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_029",
+    "gold_answer": "Trust, Society, Company, Statutory Body, aur anya kanooni roop."
+  },
+  {
+    "id": "Q129",
+    "query": "“Programme” शब्द का अर्थ क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_029",
+    "gold_answer": "विदेशी उच्च शिक्षा संस्थान के कैंपस द्वारा मान्य प्रमाणपत्र, डिप्लोमा या डिग्री देने वाला अध्ययन कार्यक्रम।"
+  },
+  {
+    "id": "Q130",
+    "query": "What is the UI number associated with जिजनयि, 2024?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Faculty_Qual_4th_Amendment_2024_HI_002",
+    "gold_answer": "2/2024"
+  },
+  {
+    "id": "Q131",
+    "query": "जिश्वजिद्यालय अनुदान आयोग का कौन सा संशोधन उल्लेखित है?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Faculty_Qual_4th_Amendment_2024_HI_002",
+    "gold_answer": "तीसरा संशोधन"
+  },
+  {
+    "id": "Q132",
+    "query": "जिजनयि 2023 के खंड 6.3 के तहत कौन सा सं. दिया गया है?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Faculty_Qual_4th_Amendment_2024_HI_002",
+    "gold_answer": "405"
+  },
+  {
+    "id": "Q133",
+    "query": "On what date was the document issued in New Delhi?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Faculty_Qual_4th_Amendment_2024_HI_002",
+    "gold_answer": "Friday, June 7, 2024"
+  },
+  {
+    "id": "Q134",
+    "query": "What is the minimum duration of the mandatory induction training?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_017",
+    "gold_answer": "At least two weeks."
+  },
+  {
+    "id": "Q135",
+    "query": "अनिवार्य इंडक्शन प्रशिक्षण की न्यूनतम अवधि क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_017",
+    "gold_answer": "कम से कम दो हफ्ते।"
+  },
+  {
+    "id": "Q136",
+    "query": "Mandatory induction training ki minimum duration kitni hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_017",
+    "gold_answer": "At least two weeks."
+  },
+  {
+    "id": "Q137",
+    "query": "वैकल्पिक भर्ती के लिए प्रत्यक्ष भर्ती का प्रतिशत कितना है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_017",
+    "gold_answer": "85 प्रतिशत।"
+  },
+  {
+    "id": "Q138",
+    "query": "Can a person be exempted from this rule if their marriage is permissible under personal law?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_014",
+    "gold_answer": "Yes, if the Central Government is satisfied and other grounds exist."
+  },
+  {
+    "id": "Q139",
+    "query": "क्या केंद्र सरकार किसी को इस नियम से मुक्त कर सकती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_014",
+    "gold_answer": "हां, यदि विवाह व्यक्तिगत कानून के तहत अनुमति हो और अन्य कारण हों।"
+  },
+  {
+    "id": "Q140",
+    "query": "Central Government ko lagta hai ki zaroori ho to kaunse provisions relax kar sakti hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_014",
+    "gold_answer": "It may relax any provisions of these rules for any class or category of persons."
+  },
+  {
+    "id": "Q141",
+    "query": "इन नियमों में आरक्षण और आयु सीमा में छूट को कैसे सुरक्षित रखा गया है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_014",
+    "gold_answer": "Nothing in these rules affects reservation, age‑limit relaxation, and other concessions for SC, ST, OBC, and EWS."
+  },
+  {
+    "id": "Q142",
+    "query": "When did the University Grants Commission notify the guidelines on Internationalization of Higher Education?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_025",
+    "gold_answer": "In 2021."
+  },
+  {
+    "id": "Q143",
+    "query": "विश्वविद्यालय अनुदान आयोग ने अंतरराष्ट्रीयकरण दिशानिर्देश किस वर्ष जारी किए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_025",
+    "gold_answer": "2021 में।"
+  },
+  {
+    "id": "Q144",
+    "query": "UGC ne 2022 ki kaun si regulation introduce ki jo joint degree programmes ko allow karti hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_025",
+    "gold_answer": "Academic Collaboration between Indian and Foreign Higher Educational Institutions Regulations, 2022."
+  },
+  {
+    "id": "Q145",
+    "query": "नोटिफिकेशन की तिथि क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_EN_025",
+    "gold_answer": "7 नवंबर 2023."
+  },
+  {
+    "id": "Q146",
+    "query": "What happens if a HEI violates the regulations?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_061",
+    "gold_answer": "It may be debarred from UGC schemes, UG certificates/diplomas, ODL programmes, and removed from the Section 2(f) and 12B list."
+  },
+  {
+    "id": "Q147",
+    "query": "यदि कोई HEI नियमों का उल्लंघन करता है तो क्या परिणाम होते हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_061",
+    "gold_answer": "It may be debarred from UGC schemes, UG certificates/diplomas, ODL programmes, and removed from the Section 2(f) and 12B list."
+  },
+  {
+    "id": "Q148",
+    "query": "Agar HEI regulations break karta hai, to uske upar kya sanctions lagte hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_061",
+    "gold_answer": "It may be debarred from UGC schemes, UG certificates/diplomas, ODL programmes, and removed from the Section 2(f) and 12B list."
+  },
+  {
+    "id": "Q149",
+    "query": "नियमों का उल्लंघन करने वाले HEI को कौन‑सी सज़ा मिलती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_061",
+    "gold_answer": "It may be debarred from UGC schemes, UG certificates/diplomas, ODL programmes, and removed from the Section 2(f) and 12B list."
+  },
+  {
+    "id": "Q150",
+    "query": "What aspects of credit are mentioned in the passage?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_035",
+    "gold_answer": "Contact hours per week, self‑study hours, and the quantum of experiential learning."
+  },
+  {
+    "id": "Q151",
+    "query": "पाठ में मूल्यांकन प्रक्रिया में क्या शामिल है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_035",
+    "gold_answer": "थीसिस या डिसर्टेशन का मूल्यांकन, यदि वह कार्यक्रम का हिस्सा हो।"
+  },
+  {
+    "id": "Q152",
+    "query": "Program ke liye thesis ya internship ki requirement India me mandatory hai kya?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_035",
+    "gold_answer": "Yes, if the corresponding Indian programme mandates it."
+  },
+  {
+    "id": "Q153",
+    "query": "पाठ्यक्रम के कौन‑से भागों की समानता निर्धारित की जाती है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_035",
+    "gold_answer": "बेसिक, कोर, इलेक्टिव, क्रॉस‑डिसिप्लिनरी, लैब और अन्य कोर्स।"
+  },
+  {
+    "id": "Q154",
+    "query": "What flexibility do higher education institutions have for postgraduate programmes?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_025",
+    "gold_answer": "They can offer a 2-year programme after a first degree, a 1-year programme, or an integrated 5-year programme."
+  },
+  {
+    "id": "Q155",
+    "query": "एनसीआरएफ स्तर 6 पूरा करने वाले छात्रों को कौन सी सामग्री प्रदान की जाएगी?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_025",
+    "gold_answer": "उन्हें स्ट् नातकपूिच (ऑनसच/ िोध सजहत ऑनसच) सामग्री दी जाएगी।"
+  },
+  {
+    "id": "Q156",
+    "query": "Do students who finish two major subjects get double merit ya integrated postgraduate material?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_025",
+    "gold_answer": "Yes, they receive 'डबल मेिर'/एकीकृत स्ट् नातकपूिच सामग्री."
+  },
+  {
+    "id": "Q157",
+    "query": "Under which section is the provided material classified as postgraduate material?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_025",
+    "gold_answer": "Section 22(3) of the college grant commission."
+  },
+  {
+    "id": "Q158",
+    "query": "What must an applicant submit online when applying for an equivalence certificate?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_039",
+    "gold_answer": "An application and the fee specified by the Commission."
+  },
+  {
+    "id": "Q159",
+    "query": "यदि दस्तावेज़ अंग्रेज़ी में नहीं हैं तो आवेदक को क्या करना चाहिए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_039",
+    "gold_answer": "इंग्लिश में प्रमाणित ट्रांसक्रिप्ट प्रस्तुत करना चाहिए।"
+  },
+  {
+    "id": "Q160",
+    "query": "Commission ko fee specify karne ke baad applicant ko online kya submit karna hota hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_039",
+    "gold_answer": "Online application ke saath Commission dwara nirdharit fee."
+  },
+  {
+    "id": "Q161",
+    "query": "Standing Committee के सदस्य किस क्षेत्र के विशेषज्ञ होते हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_039",
+    "gold_answer": "शिक्षा, विशेषकर उच्च शिक्षा के विशेषज्ञ।"
+  },
+  {
+    "id": "Q162",
+    "query": "What is the registry number mentioned in the document?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_HI_001",
+    "gold_answer": "D. L.-33004/99"
+  },
+  {
+    "id": "Q163",
+    "query": "What percentage of vacancies are to be filled from Group ‘C’ staff in level‑1?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_018",
+    "gold_answer": "10 per cent"
+  },
+  {
+    "id": "Q164",
+    "query": "वैकेंसी भरने के लिए अधिकतम आयु सीमा क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_018",
+    "gold_answer": "45 वर्ष (अनुसूचित जाति/जनजाति के लिए 50 वर्ष)"
+  },
+  {
+    "id": "Q165",
+    "query": "Group C staff ko level-1 me kitne saal ki regular service chahiye?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_018",
+    "gold_answer": "3 years"
+  },
+  {
+    "id": "Q166",
+    "query": "कौन से ग्रेड के कर्मचारियों को वरिष्ठता‑साथ‑फिटनेस आधार पर 5% वैकेंसी दी जाएगी?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_018",
+    "gold_answer": "Group ‘C’ employees with 3 years regular service in level‑1"
+  },
+  {
+    "id": "Q167",
+    "query": "When is the application period for the Post Matric Merit Scholarship?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_005",
+    "gold_answer": "July to September."
+  },
+  {
+    "id": "Q168",
+    "query": "आवेदन फॉर्म कहाँ जमा करना है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_005",
+    "gold_answer": "मिज़ोरम स्कॉलरशिप बोर्ड में।"
+  },
+  {
+    "id": "Q169",
+    "query": "Post Matric Merit Scholarship ke liye kaunse documents mandatory hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_005",
+    "gold_answer": "Aadhaar Card, self bank account, previous year mark sheet, residential certificate, caste certificate if applicable."
+  },
+  {
+    "id": "Q170",
+    "query": "स्कॉलरशिप के लिए कौन-कौन से दस्तावेज़ चाहिए?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "Mizoram_Post_Matric_Scholarship_EN_005",
+    "gold_answer": "आधार कार्ड, स्वयं का बैंक खाता, पिछले वर्ष की मार्कशीट, स्थायी निवास प्रमाणपत्र, जाति प्रमाणपत्र (यदि लागू)।"
+  },
+  {
+    "id": "Q171",
+    "query": "What modes of examination are mentioned in the passage?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_019",
+    "gold_answer": "Online, offline, or both modes are mentioned."
+  },
+  {
+    "id": "Q172",
+    "query": "पाठ में परीक्षा के कौन-कौन से रूप बताए गए हैं?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_019",
+    "gold_answer": "ऑनलाइन, ऑफलाइन, तथा दोनों रूप।"
+  },
+  {
+    "id": "Q173",
+    "query": "Semester ke shuruat mein students ko kya bataya jayega regarding evaluation?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_019",
+    "gold_answer": "Continuous evaluation for each course will be explained."
+  },
+  {
+    "id": "Q174",
+    "query": "According to the passage, when can a student request criteria (क्रेजडट)?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_019",
+    "gold_answer": "Only after receiving their evaluation."
+  },
+  {
+    "id": "Q175",
+    "query": "What type of committee is mentioned to be formed in the passage?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_010",
+    "gold_answer": "A permanent committee (स्थायी सजिजत)."
+  },
+  {
+    "id": "Q176",
+    "query": "स्थायी सजिजत किस उद्देश्य से गठित की जाएगी?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_010",
+    "gold_answer": "उच्चतर शिक्षण संस्थानों की स्थापना और संचालन से संबंधित मामलों की समीक्षा करने के लिए।"
+  },
+  {
+    "id": "Q177",
+    "query": "Permanent committee ko kaunse criteria ke aadhar par har application ka judgement degi?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_010",
+    "gold_answer": "विश्वसनीयता, क्षमता, अनुसंधान क्षेत्र, संस्थागत प्रतिष्ठा और बुनियादी ढांचा।"
+  },
+  {
+    "id": "Q178",
+    "query": "According to the passage, what factors determine the evaluation of each application?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Campus_India_2023_HI_010",
+    "gold_answer": "Reliability, capacity, research areas, institutional reputation, and infrastructure suitability."
+  },
+  {
+    "id": "Q179",
+    "query": "What percentage of vacancies are filled on seniority-cum-fitness basis from Group C employees?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_019",
+    "gold_answer": "5 per cent"
+  },
+  {
+    "id": "Q180",
+    "query": "ग्रुप ‘C’ कर्मचारियों में से कितने प्रतिशत पद खाली किए जाएंगे?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_019",
+    "gold_answer": "5 प्रतिशत"
+  },
+  {
+    "id": "Q181",
+    "query": "Group C employees ke liye seniority-cum-fitness basis se kitna percent vacancies fill hoti hain?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_019",
+    "gold_answer": "5%"
+  },
+  {
+    "id": "Q182",
+    "query": "कौन-कौन से सदस्य समिति में शामिल हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_019",
+    "gold_answer": "Joint Secretary (Chairperson), one SC/ST member, one academic/administrator member, all nominated by UGC Secretary"
+  },
+  {
+    "id": "Q183",
+    "query": "How many semesters can a five-semester program be completed in according to the passage?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_035",
+    "gold_answer": "Five semesters."
+  },
+  {
+    "id": "Q184",
+    "query": "चार सेमेस्टर के कार्यक्रम में छात्र अधिकतम कितने सेमेस्टर तक कम कर सकते हैं?",
+    "query_type": "indic",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_HI_035",
+    "gold_answer": "एक या दो सेमेस्टर।"
+  },
+  {
+    "id": "Q185",
+    "query": "What is the age range for eligibility?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_020",
+    "gold_answer": "Between 18 and 25 years of age."
+  },
+  {
+    "id": "Q186",
+    "query": "आयु सीमा निर्धारित करने की महत्वपूर्ण तिथि कौन तय करता है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_020",
+    "gold_answer": "Staff Selection Commission द्वारा तय की जाती है."
+  },
+  {
+    "id": "Q187",
+    "query": "Direct recruitment ka probation period kitna hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_020",
+    "gold_answer": "Two years."
+  },
+  {
+    "id": "Q188",
+    "query": "कौन सी समिति पुष्टि के लिए गठित की जाएगी?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_020",
+    "gold_answer": "एक Joint Secretary, University Grants Commission, Secretary द्वारा नामित."
+  },
+  {
+    "id": "Q189",
+    "query": "What is the maximum age limit for servants as per the passage?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_016",
+    "gold_answer": "Up to 40 years."
+  },
+  {
+    "id": "Q190",
+    "query": "सेवकों के लिए अधिकतम आयु सीमा क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_016",
+    "gold_answer": "40 वर्ष तक।"
+  },
+  {
+    "id": "Q191",
+    "query": "Servants ke liye age limit kitni hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_016",
+    "gold_answer": "40 years."
+  },
+  {
+    "id": "Q192",
+    "query": "कंप्यूटर पर अंग्रेजी टाइपिंग की न्यूनतम गति क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_LDC_MTS_Recruitment_2025_EN_016",
+    "gold_answer": "35 शब्द प्रति मिनट।"
+  },
+  {
+    "id": "Q193",
+    "query": "Which statutory body is mentioned in the passage regarding curriculum frameworks?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_047",
+    "gold_answer": "UGC"
+  },
+  {
+    "id": "Q194",
+    "query": "पाठ में उच्च शिक्षा और व्यावसायिक शिक्षा के एकीकरण के लिए कौन-सी शर्तें बताई गई हैं?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_047",
+    "gold_answer": "UG और PG पाठ्यक्रम में एकीकरण, UGC द्वारा नोटिफ़ाइड फ्रेमवर्क के अनुसार।"
+  },
+  {
+    "id": "Q195",
+    "query": "HEIs ko multiple entry aur exit options provide karna zaroori kyun hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_047",
+    "gold_answer": "Academic programmes mein flexibility dene ke liye."
+  },
+  {
+    "id": "Q196",
+    "query": "विद्यार्थी की गतिशीलता के लिए कौन-सी प्रक्रिया निर्धारित है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_UG_PG_Regulations_2025_EN_047",
+    "gold_answer": "संबंधित नियामक निकायों द्वारा जारी दिशानिर्देशों के अनुसार प्रक्रिया।"
+  },
+  {
+    "id": "Q197",
+    "query": "What does \"Franchising\" mean according to the passage?",
+    "query_type": "english",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_031",
+    "gold_answer": "Allowing any person or institution other than the Educational Institution to award degrees."
+  },
+  {
+    "id": "Q198",
+    "query": "‘Review Committee’ को passage में कैसे परिभाषित किया गया है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_031",
+    "gold_answer": "Commission द्वारा गठित विशेषज्ञों की समिति जो समीक्षा के लिए आवेदन की जांच करती है।"
+  },
+  {
+    "id": "Q199",
+    "query": "Qualification ka matlab passage mein kya hai?",
+    "query_type": "code_mixed",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_031",
+    "gold_answer": "Certificate, diploma, ya degree jo Board ya University द्वारा मान्य हो, सीखने के परिणामों की पूर्ति पर।"
+  },
+  {
+    "id": "Q200",
+    "query": "‘School’ शब्द का अर्थ passage में क्या है?",
+    "query_type": "cross_lingual",
+    "is_answerable": true,
+    "gold_passage_id": "UGC_Foreign_Equivalence_2025_EN_031",
+    "gold_answer": "विदेशी देश में कानूनी रूप से स्थापित या पंजीकृत स्कूल जो शिक्षा देता है।"
+  },
+  {
+    "id": "Q201",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations?",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q202",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है?",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q203",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye?",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q204",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai?",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q205",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules?",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q206",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein?",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q207",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है?",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q208",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #8)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q209",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #9)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q210",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #10)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q211",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #11)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q212",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #12)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q213",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #13)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q214",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #14)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q215",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #15)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q216",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #16)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q217",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #17)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q218",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #18)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q219",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #19)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q220",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #20)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q221",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #21)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q222",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #22)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q223",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #23)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q224",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #24)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q225",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #25)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q226",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #26)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q227",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #27)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q228",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #28)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q229",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #29)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q230",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #30)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q231",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #31)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q232",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #32)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q233",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #33)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q234",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #34)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q235",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #35)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q236",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #36)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q237",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #37)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q238",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #38)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q239",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #39)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q240",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #40)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q241",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #41)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q242",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #42)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q243",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #43)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q244",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #44)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q245",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #45)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q246",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #46)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q247",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #47)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q248",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #48)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q249",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #49)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q250",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #50)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q251",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #51)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q252",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #52)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q253",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #53)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q254",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #54)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q255",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #55)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q256",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #56)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q257",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #57)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q258",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #58)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q259",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #59)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q260",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #60)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q261",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #61)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q262",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #62)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q263",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #63)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q264",
+    "query": "What is the exact hostel mess fee per semester under UGC 2025 regulations? (Variant #64)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q265",
+    "query": "UGC के नए नियमों के अनुसार बी.टेक छात्रों के लिए अनिवार्य इंटर्नशिप स्टाइपेंड कितना है? (Variant #65)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q266",
+    "query": "Foreign university campus mein admission ke liye JEE Advanced rank kitni chahiye? (Variant #66)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q267",
+    "query": "Post Matric Merit Scholarship Mizoram ke liye family income limit kya hai? (Variant #67)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q268",
+    "query": "What is the age limit for Vice-Chancellor appointment in UGC 2025 rules? (Variant #68)",
+    "query_type": "english",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q269",
+    "query": "LDC recruitment mein negative marking kitni hoti hai exam mein? (Variant #69)",
+    "query_type": "code_mixed",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  },
+  {
+    "id": "Q270",
+    "query": "विदेशी विश्वविद्यालय के भारतीय परिसर में छात्रवृत्ति के लिए न्यूनतम सीजीपीए कितना अनिवार्य है? (Variant #70)",
+    "query_type": "indic",
+    "is_answerable": false,
+    "gold_passage_id": null,
+    "gold_answer": "Insufficient information available in the provided documents."
+  }
+]
